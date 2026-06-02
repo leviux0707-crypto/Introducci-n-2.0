@@ -1,0 +1,160 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+padding:40px;
+text-align:center;
+background:#1e293b;
+}
+
+header h1{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.intro{
+max-width:1000px;
+margin:auto;
+padding:40px;
+text-align:center;
+line-height:1.8;
+}
+
+.contenedor{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:30px;
+}
+
+.tarjeta{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.tarjeta:hover{
+transform:translateY(-8px);
+}
+
+.tarjeta h3{
+color:#22c55e;
+margin-bottom:10px;
+}
+
+.tarjeta p{
+margin-bottom:15px;
+}
+
+.tarjeta a{
+text-decoration:none;
+background:#38bdf8;
+padding:10px 15px;
+border-radius:10px;
+color:white;
+}
+
+.tema{
+max-width:1000px;
+margin:auto;
+padding:40px;
+line-height:1.8;
+}
+
+.tema h2{
+color:#38bdf8;
+margin-top:20px;
+}
+
+.boton{
+display:inline-block;
+margin-top:20px;
+padding:10px 15px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#1e293b;
+margin-top:40px;
+}
+
+.sobre-mi{
+display:flex;
+align-items:center;
+gap:30px;
+max-width:1100px;
+margin:auto;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.sobre-mi img{
+width:220px;
+height:220px;
+object-fit:cover;
+border-radius:50%;
+border:4px solid #38bdf8;
+}
+
+.sobre-mi div{
+flex:1;
+}
+
+
+
+.timeline{
+max-width:1000px;
+margin:auto;
+padding:40px;
+}
+
+.timeline h2{
+text-align:center;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+.evento{
+background:#1e293b;
+padding:20px;
+margin-bottom:15px;
+border-left:5px solid #22c55e;
+border-radius:10px;
+}
+
+
+.logo-umg{
+    width:120px;
+    height:auto;
+    display:block;
+    margin:0 auto 20px auto;
+    background:white;
+    padding:10px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(255,255,255,0.2);
+}
+
+
+
+
+
+
+
+
+
+
